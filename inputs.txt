@@ -1,0 +1,180 @@
+Input driver version is 1.0.1
+Input device ID: bus 0x5 vendor 0x2dc8 product 0x6012 version 0x1
+Input device name: "8BitDo Ultimate 2 Wireless"
+Supported events:
+  Event type 0 (EV_SYN)
+  Event type 1 (EV_KEY)
+    Event code 304 (BTN_SOUTH)
+    Event code 305 (BTN_EAST)
+    Event code 306 (BTN_C)
+    Event code 307 (BTN_NORTH)
+    Event code 308 (BTN_WEST)
+    Event code 309 (BTN_Z)
+    Event code 310 (BTN_TL)
+    Event code 311 (BTN_TR)
+    Event code 312 (BTN_TL2)
+    Event code 313 (BTN_TR2)
+    Event code 314 (BTN_SELECT)
+    Event code 315 (BTN_START)
+    Event code 316 (BTN_MODE)
+    Event code 317 (BTN_THUMBL)
+    Event code 318 (BTN_THUMBR)
+    Event code 319 (?)
+    Event code 704 (BTN_TRIGGER_HAPPY1)
+    Event code 705 (BTN_TRIGGER_HAPPY2)
+    Event code 706 (BTN_TRIGGER_HAPPY3)
+    Event code 707 (BTN_TRIGGER_HAPPY4)
+    Event code 708 (BTN_TRIGGER_HAPPY5)
+    Event code 709 (BTN_TRIGGER_HAPPY6)
+    Event code 710 (BTN_TRIGGER_HAPPY7)
+    Event code 711 (BTN_TRIGGER_HAPPY8)
+  Event type 3 (EV_ABS)
+    Event code 0 (ABS_X)
+      Value    127
+      Min        0
+      Max      255
+      Flat      15
+    Event code 1 (ABS_Y)
+      Value    127
+      Min        0
+      Max      255
+      Flat      15
+    Event code 2 (ABS_Z)
+      Value    127
+      Min        0
+      Max      255
+      Flat      15
+    Event code 5 (ABS_RZ)
+      Value    127
+      Min        0
+      Max      255
+      Flat      15
+      Resolution      46
+    Event code 9 (ABS_GAS)
+      Value      0
+      Min        0
+      Max      255
+      Flat      15
+    Event code 10 (ABS_BRAKE)
+      Value      0
+      Min        0
+      Max      255
+      Flat      15
+    Event code 16 (ABS_HAT0X)
+      Value      0
+      Min       -1
+      Max        1
+    Event code 17 (ABS_HAT0Y)
+      Value      0
+      Min       -1
+      Max        1
+  Event type 4 (EV_MSC)
+    Event code 4 (MSC_SCAN)
+Properties:
+Testing ... (interrupt to exit)
+Event: time 1780620267.732177, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90001
+Event: time 1780620267.732177, type 1 (EV_KEY), code 304 (BTN_SOUTH), value 1
+Event: time 1780620267.732177, -------------- SYN_REPORT ------------
+Event: time 1780620267.858770, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90001
+Event: time 1780620267.858770, type 1 (EV_KEY), code 304 (BTN_SOUTH), value 0
+Event: time 1780620267.858770, -------------- SYN_REPORT ------------
+Event: time 1780620268.287166, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90002
+Event: time 1780620268.287166, type 1 (EV_KEY), code 305 (BTN_EAST), value 1
+Event: time 1780620268.287166, -------------- SYN_REPORT ------------
+Event: time 1780620268.414627, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90002
+Event: time 1780620268.414627, type 1 (EV_KEY), code 305 (BTN_EAST), value 0
+Event: time 1780620268.414627, -------------- SYN_REPORT ------------
+Event: time 1780620268.961821, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90004
+Event: time 1780620268.961821, type 1 (EV_KEY), code 307 (BTN_NORTH), value 1
+Event: time 1780620268.961821, -------------- SYN_REPORT ------------
+Event: time 1780620269.111861, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90004
+Event: time 1780620269.111861, type 1 (EV_KEY), code 307 (BTN_NORTH), value 0
+Event: time 1780620269.111861, -------------- SYN_REPORT ------------
+Event: time 1780620269.434802, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90005
+Event: time 1780620269.434802, type 1 (EV_KEY), code 308 (BTN_WEST), value 1
+Event: time 1780620269.434802, -------------- SYN_REPORT ------------
+Event: time 1780620269.585145, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90005
+Event: time 1780620269.585145, type 1 (EV_KEY), code 308 (BTN_WEST), value 0
+Event: time 1780620269.585145, -------------- SYN_REPORT ------------
+Event: time 1780620270.793181, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90007
+Event: time 1780620270.793181, type 1 (EV_KEY), code 310 (BTN_TL), value 1
+Event: time 1780620270.793181, -------------- SYN_REPORT ------------
+Event: time 1780620270.927161, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90007
+Event: time 1780620270.927161, type 1 (EV_KEY), code 310 (BTN_TL), value 0
+Event: time 1780620270.927161, -------------- SYN_REPORT ------------
+Event: time 1780620271.175147, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90008
+Event: time 1780620271.175147, type 1 (EV_KEY), code 311 (BTN_TR), value 1
+Event: time 1780620271.175147, -------------- SYN_REPORT ------------
+Event: time 1780620271.340360, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90008
+Event: time 1780620271.340360, type 1 (EV_KEY), code 311 (BTN_TR), value 0
+Event: time 1780620271.340360, -------------- SYN_REPORT ------------
+Event: time 1780620272.405178, type 3 (EV_ABS), code 10 (ABS_BRAKE), value 255
+Event: time 1780620272.405178, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90009
+Event: time 1780620272.405178, type 1 (EV_KEY), code 312 (BTN_TL2), value 1
+Event: time 1780620272.405178, -------------- SYN_REPORT ------------
+Event: time 1780620272.532670, type 3 (EV_ABS), code 10 (ABS_BRAKE), value 0
+Event: time 1780620272.532670, type 4 (EV_MSC), code 4 (MSC_SCAN), value 90009
+Event: time 1780620272.532670, type 1 (EV_KEY), code 312 (BTN_TL2), value 0
+Event: time 1780620272.532670, -------------- SYN_REPORT ------------
+Event: time 1780620272.847814, type 3 (EV_ABS), code 9 (ABS_GAS), value 255
+Event: time 1780620272.847814, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000a
+Event: time 1780620272.847814, type 1 (EV_KEY), code 313 (BTN_TR2), value 1
+Event: time 1780620272.847814, -------------- SYN_REPORT ------------
+Event: time 1780620272.951818, type 3 (EV_ABS), code 9 (ABS_GAS), value 0
+Event: time 1780620272.951818, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000a
+Event: time 1780620272.951818, type 1 (EV_KEY), code 313 (BTN_TR2), value 0
+Event: time 1780620272.951818, -------------- SYN_REPORT ------------
+Event: time 1780620274.069700, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000c
+Event: time 1780620274.069700, type 1 (EV_KEY), code 315 (BTN_START), value 1
+Event: time 1780620274.069700, -------------- SYN_REPORT ------------
+Event: time 1780620274.189773, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000c
+Event: time 1780620274.189773, type 1 (EV_KEY), code 315 (BTN_START), value 0
+Event: time 1780620274.189773, -------------- SYN_REPORT ------------
+Event: time 1780620275.705565, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000b
+Event: time 1780620275.705565, type 1 (EV_KEY), code 314 (BTN_SELECT), value 1
+Event: time 1780620275.705565, -------------- SYN_REPORT ------------
+Event: time 1780620275.846684, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000b
+Event: time 1780620275.846684, type 1 (EV_KEY), code 314 (BTN_SELECT), value 0
+Event: time 1780620275.846684, -------------- SYN_REPORT ------------
+Event: time 1780620285.245152, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000e
+Event: time 1780620285.245152, type 1 (EV_KEY), code 317 (BTN_THUMBL), value 1
+Event: time 1780620285.245152, -------------- SYN_REPORT ------------
+Event: time 1780620285.335185, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000e
+Event: time 1780620285.335185, type 1 (EV_KEY), code 317 (BTN_THUMBL), value 0
+Event: time 1780620285.335185, -------------- SYN_REPORT ------------
+Event: time 1780620286.595159, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000f
+Event: time 1780620286.595159, type 1 (EV_KEY), code 318 (BTN_THUMBR), value 1
+Event: time 1780620286.595159, -------------- SYN_REPORT ------------
+Event: time 1780620286.617884, type 3 (EV_ABS), code 5 (ABS_RZ), value 128
+Event: time 1780620286.617884, -------------- SYN_REPORT ------------
+Event: time 1780620286.625166, type 3 (EV_ABS), code 5 (ABS_RZ), value 132
+Event: time 1780620286.625166, -------------- SYN_REPORT ------------
+Event: time 1780620286.647790, type 3 (EV_ABS), code 5 (ABS_RZ), value 135
+Event: time 1780620286.647790, -------------- SYN_REPORT ------------
+Event: time 1780620286.655158, type 3 (EV_ABS), code 2 (ABS_Z), value 129
+Event: time 1780620286.655158, -------------- SYN_REPORT ------------
+Event: time 1780620286.655213, type 3 (EV_ABS), code 5 (ABS_RZ), value 136
+Event: time 1780620286.655213, -------------- SYN_REPORT ------------
+Event: time 1780620286.669841, type 3 (EV_ABS), code 5 (ABS_RZ), value 135
+Event: time 1780620286.669841, -------------- SYN_REPORT ------------
+Event: time 1780620286.677183, type 3 (EV_ABS), code 5 (ABS_RZ), value 134
+Event: time 1780620286.677183, -------------- SYN_REPORT ------------
+Event: time 1780620286.684747, type 3 (EV_ABS), code 2 (ABS_Z), value 127
+Event: time 1780620286.684747, type 3 (EV_ABS), code 5 (ABS_RZ), value 133
+Event: time 1780620286.684747, -------------- SYN_REPORT ------------
+Event: time 1780620286.699733, type 3 (EV_ABS), code 5 (ABS_RZ), value 131
+Event: time 1780620286.699733, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000f
+Event: time 1780620286.699733, type 1 (EV_KEY), code 318 (BTN_THUMBR), value 0
+Event: time 1780620286.699733, -------------- SYN_REPORT ------------
+Event: time 1780620286.708185, type 3 (EV_ABS), code 5 (ABS_RZ), value 130
+Event: time 1780620286.708185, -------------- SYN_REPORT ------------
+Event: time 1780620286.708245, type 3 (EV_ABS), code 5 (ABS_RZ), value 128
+Event: time 1780620286.708245, -------------- SYN_REPORT ------------
+Event: time 1780620286.723188, type 3 (EV_ABS), code 5 (ABS_RZ), value 127
+Event: time 1780620286.723188, -------------- SYN_REPORT ------------
+Event: time 1780620291.739788, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000d
+Event: time 1780620291.739788, type 1 (EV_KEY), code 316 (BTN_MODE), value 1
+Event: time 1780620291.739788, -------------- SYN_REPORT ------------
+Event: time 1780620291.904749, type 4 (EV_MSC), code 4 (MSC_SCAN), value 9000d
+Event: time 1780620291.904749, type 1 (EV_KEY), code 316 (BTN_MODE), value 0
+Event: time 1780620291.904749, -------------- SYN_REPORT ------------

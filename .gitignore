@@ -1,0 +1,23 @@
+# Saves e estados — não versionar
+SAVES/
+SCRATCH/
+
+# Cache de shaders compilados
+SCRATCH/cache/
+SCRATCH/shaders/
+
+# Texture packs — geralmente grandes demais para git
+TEXTURES/
+
+# Backup de assets gerado pelo bootstrap
+/usr/share/ppsspp/assets.bak.*
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ppsspp.ini contém caminhos absolutos e state pessoal — versionar com cuidado
+# Descomente se não quiser versionar:
+# CONFIGS/ppsspp/PSP/SYSTEM/ppsspp.ini
